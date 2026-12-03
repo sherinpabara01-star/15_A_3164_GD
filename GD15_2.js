@@ -1,3 +1,7 @@
+// Nama  : Nathania Sherin Jean Pabara
+// NPM   : 251713164
+// Kelas : A
+
 function kirimDataServer(npm, kelas, isSuccess) {
   return new Promise((resolve, reject) => {
     setTimeout(() => {
@@ -26,14 +30,14 @@ async function prosesSinkronisasi(npm, kelas, isSuccess) {
 
 async function jalankanAplikasi() {
   try {
-    await prosesSinkronisasi("251713164", "DSI A", false);
+    await prosesSinkronisasi("251713164", "A", false);
   } catch (error) {
     console.error(
-      `[Kelas DSI A - 251713164] Global Handler menangkap re-throw: ${error.message}`
+      `[Kelas A - 251713164] Global Handler menangkap re-throw: ${error.message}`
     );
   }
 
-  await prosesSinkronisasi("251713164", "DSI A", true);
+  await prosesSinkronisasi("251713164", "A", true);
 }
 
 jalankanAplikasi();
